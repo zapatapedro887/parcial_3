@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f2f4f8;
+    font-family: Arial, sans-serif;
+}
+
+/* Contenedor principal */
+.card {
+    background: white;
+    width: 420px;
+    padding: 40px 35px;          /* más espacio lateral */
+    border-radius: 22px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+/* Título */
+h1 {
+    color: #0d6efd;
+    margin-bottom: 12px;
+}
+
+/* Texto */
+p {
+    color: #555;
+    margin-bottom: 30px;
+}
+
+/* Botones */
+.btn {
+    display: block;
+    width: 100%;
+    padding: 15px 10px;
+    margin: 12px 0;
+    border-radius: 12px;
+    font-size: 16px;
+    color: white;
+    text-decoration: none;
+    box-sizing: border-box;     /* CLAVE para que no se salga */
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+/* Colores */
+.btn-blue {
+    background: #0d6efd;
+}
+
+.btn-green {
+    background: #198754;
+}
+
+.btn-dark {
+    background: #212529;
+}
+
+/* Hover */
+.btn:hover {
+    opacity: 0.9;
+    transform: scale(0.98);     /* efecto sutil y profesional */
+}
